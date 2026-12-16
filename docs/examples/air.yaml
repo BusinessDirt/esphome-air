@@ -1,0 +1,14 @@
+esphome:
+  name: air-office
+  friendly_name: Office Air
+
+packages:
+  core: !include ../../src/packages/core.yaml
+
+wifi:
+  ssid: !secret wifi_ssid
+  password: !secret wifi_password
+
+api:
+  encryption:
+    key: !secret air_api_key
