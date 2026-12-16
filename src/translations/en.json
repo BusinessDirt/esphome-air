@@ -1,0 +1,5 @@
+{
+  "temperature": "Temperature",
+  "humidity": "Relative humidity",
+  "pressure": "Pressure"
+}

@@ -1,0 +1,7 @@
+# Shared prototype target for Air Mini and Air Pro.
+esp32:
+  board: seeed_xiao_esp32c3
+  framework:
+    type: esp-idf
+
+logger:
